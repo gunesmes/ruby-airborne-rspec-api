@@ -68,7 +68,7 @@ GEM
       pry (~> 0.10)
     public_suffix (5.1.1)
     racc (1.7.3)
-    rack (2.2.25)
+    rack (2.2.26)
     rack-test (1.1.0)
       rack (>= 1.0, < 3)
     rake (13.0.1)
